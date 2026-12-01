@@ -507,6 +507,15 @@ em {
   text-transform: uppercase;
 }
 
+.big-quote {
+  font-size: 2.75rem;
+  font-family: var(--font-family-heading);
+  font-weight: 100;
+  color: var(--color-text-project-title);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
 .project-subtitle {
   font-size: 1.25rem;
   font-family: var(--font-family-heading);
@@ -857,6 +866,7 @@ a.nav-link-primary:hover {
   border: 2px solid var(--color-black);
   border-radius: 5%;
   padding: 5%;
+  margin-bottom: 1rem;
 }
 
 .courier-cover-grid {
@@ -1435,7 +1445,7 @@ img {
 /* Individual navigation item styles */
 .sidebar-nav-item {
   font-family: var(--font-family-subheading);
-  font-weight: 100;
+  font-weight: 200;
   text-transform: uppercase;
   color: var(--color-text-primary);
   margin-bottom: 1rem; /* Space between each navigation item */
@@ -1496,6 +1506,11 @@ img {
   flex: 1; /* Flex-grow to take up available space */
 }
 
+.about-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 1rem;
+}
 /* Image section in the About page grid */
 .about-grid-image {
   grid-column: 1 / 2; /* Image spans the first column */
@@ -1755,11 +1770,20 @@ body {
 
 .project-title-style {
   margin-bottom: 2rem;
+  font-weight: 200;
+
   border-bottom: var(--color-black) 1.5px;
   border-style: solid;
 }
 
 .project-description-style {
+  font-size: 0.9rem;
+  font-family: var(--font-family-heading);
+  font-weight: 200;
+  margin-bottom: 0.75rem;
+}
+
+.prof-testimony-style {
   font-size: 0.9rem;
   font-family: var(--font-family-heading);
   font-weight: 200;
@@ -2159,6 +2183,9 @@ to keep your styles reusable and consistent.
     grid-template-columns: 2fr 3fr;
   }
 
+  .about-cards {
+    grid-template-columns: 1fr 1fr;
+  }
   .about-grid-image {
     grid-column: 1 / 2;
     grid-row: 1 / 2;

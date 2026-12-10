@@ -1217,7 +1217,6 @@ img {
   align-items: flex-end;
   flex-direction: row;
   padding: var(--padding-medium);
-
   transition:
     opacity var(--duration-normal),
     visibility var(--duration-normal);
@@ -1422,8 +1421,9 @@ img {
   color: var(--color-bg);
   font-weight: 700;
   text-transform: uppercase;
-  line-height: 9rem;
+
   font-size: 12vw;
+  line-height: 9vw;
 }
 
 .no-image-big-name {
@@ -1446,8 +1446,8 @@ img {
 .title-over-corner {
   text-align: right;
   position: absolute;
-  bottom: 1rem;
-  right: 2rem;
+  /* bottom: 1rem;
+  right: 2rem; */
 }
 
 .title-over-corner-rev {

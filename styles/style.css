@@ -1783,7 +1783,11 @@ body {
 }
 .col-two-thirds {
   width: 70%;
+  align-self: flex-start;
+}
 
+.col-one-third {
+  width: 40%;
   align-self: flex-start;
 }
 .col-3 {
